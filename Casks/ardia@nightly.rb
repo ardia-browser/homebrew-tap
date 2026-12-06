@@ -1,6 +1,6 @@
 cask "ardia@nightly" do
-  version "0.2.50-nightly.3"
-  sha256 "89fbabc83f1fdcfe4fd2c87034cc254ac9dfc2e6110151a1c8e6e663274e5d21"
+  version "0.2.51-nightly.2"
+  sha256 "acef51cc1024d52205bc999c114a1ec07045a43527f38d94727096ccb46141fa"
 
   url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}.dmg"
   name "Ardia Nightly"
