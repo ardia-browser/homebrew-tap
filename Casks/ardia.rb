@@ -1,8 +1,11 @@
 cask "ardia" do
-  version "0.2.49"
-  sha256 "a6b2ac66e4da66ecf7473adbed6bb00e01e4388f908e0e119d97c8a428a2badc"
+  arch intel: "-x86_64"
 
-  url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}.dmg"
+  version "0.2.52"
+  sha256 arm:   "d1c8fdf247f2cb2b271c9e1f393707863df1bdc388365a7f9e8b259bc4287d35",
+         intel: "2c591eac5136772eea5375ffc428b36a3e5d052c9475b549b4aa5d8669f280de"
+
+  url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}#{arch}.dmg"
   name "Ardia"
   desc "Web browser with Arc's sidebar and Dia's polish"
   homepage "https://ardia.dev/"
@@ -14,7 +17,6 @@ cask "ardia" do
 
   auto_updates true
   conflicts_with cask: "ardia@nightly"
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "Ardia.app"
