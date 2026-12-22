@@ -1,9 +1,9 @@
 cask "ardia@nightly" do
   arch intel: "-x86_64"
 
-  version "0.2.53-nightly.6"
-  sha256 arm:   "2b3fb7f9c6e36c3ded507ba5066276df183164242290787f722cdce5a65fe8ef",
-         intel: "2f92e75b2662857c626f59df77166a5f5fc35fd312eb18efbbba11329937a207"
+  version "0.2.53-nightly.7"
+  sha256 arm:   "e5d0d4b55f7a50292edea95a98dd06e4db5fd4e1484a497eca6fe4e36cb2fa93",
+         intel: "029c76de4c8b472bd5425f8584c02288657dfc0e0648132dddf66b5f19fc2969"
 
   url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}#{arch}.dmg"
   name "Ardia Nightly"
