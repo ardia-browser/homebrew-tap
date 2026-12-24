@@ -1,9 +1,9 @@
 cask "ardia" do
   arch intel: "-x86_64"
 
-  version "0.2.52"
-  sha256 arm:   "d1c8fdf247f2cb2b271c9e1f393707863df1bdc388365a7f9e8b259bc4287d35",
-         intel: "2c591eac5136772eea5375ffc428b36a3e5d052c9475b549b4aa5d8669f280de"
+  version "0.2.53"
+  sha256 arm:   "69d772f13a2d9bd65282adf2100d49775019e062867654087620f7333f40b4a9",
+         intel: "d0b47823c823302048cdf2b75304cc06a5579efdf47949f81fe5458119237a0e"
 
   url "https://github.com/ardia-browser/ardia/releases/download/v#{version}/Ardia-#{version}#{arch}.dmg"
   name "Ardia"
